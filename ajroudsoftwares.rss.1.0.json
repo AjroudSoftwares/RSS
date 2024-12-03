@@ -1,0 +1,31 @@
+{
+  "manifests": {
+    "ajroudsoftwares/rss": {
+      "manifest": {
+        "bundles": {
+          "ajroudsoftwares\\RSSBundle\\AjroudSoftwaresRSSBundle": [
+            "all"
+          ]
+        },
+        "copy-from-recipe": {
+          "config/": "%CONFIG_DIR%"
+        }
+      },
+      "files": {
+        "config/packages/ajroud_softwares_rss.yaml": {
+          "contents": [
+            "ajroud_softwares_rss:",
+            "    RSSBundle:",
+            "        cache:",
+            "            expire: 3600",
+            "            dir: '%kernel.cache_dir%/rss'",
+            "            user_agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'",
+            ""
+          ],
+          "executable": false
+        }
+      },
+      "ref": "7405f3af8z12d15a121afeazdddef636c6c7ff00"
+    }
+  }
+}
