@@ -16,10 +16,11 @@ class AjroudSoftwaresRSSBundle extends AbstractBundle
             ->arrayNode('RSSBundle')
             ->children()
             ->arrayNode('cache')
+            ->addDefaultsIfNotSet()
             ->children()
-            ->integerNode('expire')->end()
-            ->stringNode('dir')->end()
-            ->stringNode('user_agent')->end()
+            ->integerNode('expire')->defaultValue(3600)->end()
+            ->stringNode('dir')->defaultValue('%kernel.cache_dir%/rss')->end()
+            ->stringNode('user_agent')->defaultValue('Mozilla/5.0 (Windows NT 10.0; Win64; x64)')->end()
             ->end() // cache
             ->end()
             ->end() // RSSBundle

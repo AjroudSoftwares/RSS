@@ -6,6 +6,7 @@ use AjroudSoftwares\RSSBundle\Models\Channel;
 use DateTime;
 use Psr\Log\LoggerInterface;
 use SimpleXMLElement;
+use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
 class RSSFeed extends AbstractFeed

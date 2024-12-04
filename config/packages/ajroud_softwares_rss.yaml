@@ -1,6 +1,0 @@
-ajroud_softwares_rss:
-  RSSBundle:
-    cache:
-      expire: 3600
-      dir: '%kernel.cache_dir%/rss'
-      user_agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'

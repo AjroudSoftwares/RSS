@@ -12,28 +12,29 @@
 To install the RSSBundle, use Composer:
 
 ```bash
-composer require ajroudsoftwares/rssbundle
+composer require ajroudsoftwares/rss
 ```
 
 ## Usage
 
-To use the RSSBundle, configure it in your Symfony application. Add the following configuration to your `config/packages/rss_bundle.yaml`:
+To override the RSSBundle defaults, configure it in your Symfony application. Add the following configuration to your `config/packages/ajroud_softwares_rss.yaml`:
 
 ```yaml
-RSSBundle:
-  cache:
-    expire: 3600
-    dir: '%kernel.cache_dir%/rss'
-    user_agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
+ajroud_softwares_rss:
+  RSSBundle:
+    cache:
+      expire: 3600
+      dir: '%kernel.cache_dir%/rss'
+      user_agent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
 ```
 
 Then, you can use the `RSSFeed` service in your application:
 
 ```php
-use AjroudSoftwares\RSSBundle\Service\RSSFeed;
+use AjroudSoftwares\RSSBundle\RSSFeed;
 
-// Example usage
-$rssFeed = $this->get(RSSFeed::class);
+// inject service in your controller or service and use it
+$rssFeed = $this->rssFeed;
 $rssContent = $rssFeed->loadRss('https://example.com/rss');
 ```
 
