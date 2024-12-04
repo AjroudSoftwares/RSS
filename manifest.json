@@ -1,0 +1,11 @@
+{
+  "aliases": ["rss-bundle","ajroudsoftwaresrss"],
+  "bundles": {
+    "ajroudsoftwares\\RSSBundle\\AjroudSoftwaresRSSBundle": [
+      "all"
+    ]
+  },
+  "copy-from-recipe": {
+    "config/": "%CONFIG_DIR%"
+  }
+}
